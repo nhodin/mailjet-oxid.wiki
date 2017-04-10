@@ -1,1 +1,1 @@
-Welcome to the mailjet-oxid wiki!
+How it works after setup?
